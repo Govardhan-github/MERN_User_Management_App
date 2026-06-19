@@ -1,0 +1,20 @@
+<mat-toolbar class="header">
+  <button (click)="toggleSidebar()" matIconButton class="example-icon" aria-label="Example icon-button with menu icon">
+    <mat-icon >menu</mat-icon>
+  </button>
+  <span>My App</span>
+  <span class="example-spacer"></span>
+
+  <select (change)="onSelectHandler($event)" name="language" id="language">
+    <option value="en">English</option>
+    <option value="es">Spanish</option>
+    <option value="fr">French</option>
+  </select>
+  <button matIconButton class="example-icon favorite-icon" aria-label="Example icon-button with heart icon">
+    <mat-icon>favorite</mat-icon>
+  </button>
+
+  <button matIconButton class="example-icon" aria-label="Example icon-button with share icon">
+    <mat-icon>share</mat-icon>
+  </button>
+</mat-toolbar>

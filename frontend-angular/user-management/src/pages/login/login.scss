@@ -1,0 +1,27 @@
+.home-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+
+    background: linear-gradient(180deg,
+            rgba(250, 250, 250, 0.05),
+            rgba(250, 250, 250, 0.1));
+}
+
+
+.image-con {
+    flex: 1;
+    background: red;
+}
+
+.content-con {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+}

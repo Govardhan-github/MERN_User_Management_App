@@ -1,0 +1,45 @@
+<mat-drawer-container class="example-container">
+  <mat-drawer mode="side" [opened]="isOpen" class="sidebar">
+
+    <div class="logo">
+      <h2>User Management</h2>
+    </div>
+
+    <nav class="menu">
+      <a mat-button class="menu-item">
+        <mat-icon>dashboard</mat-icon>
+        <span>Dashboard</span>
+      </a>
+
+      <a mat-button class="menu-item">
+        <mat-icon>group</mat-icon>
+        <span>Users</span>
+      </a>
+
+      <a mat-button class="menu-item">
+        <mat-icon>person_add</mat-icon>
+        <span>Add User</span>
+      </a>
+
+      <a mat-button class="menu-item">
+        <mat-icon>assignment</mat-icon>
+        <span>Reports</span>
+      </a>
+
+      <a mat-button class="menu-item">
+        <mat-icon>settings</mat-icon>
+        <span>Settings</span>
+      </a>
+
+      <a mat-button class="menu-item">
+        <mat-icon>logout</mat-icon>
+        <span>Logout</span>
+      </a>
+    </nav>
+
+  </mat-drawer>
+
+  <!-- <mat-drawer-content>
+    <router-outlet></router-outlet>
+  </mat-drawer-content> -->
+</mat-drawer-container>

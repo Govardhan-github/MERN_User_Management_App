@@ -1,0 +1,16 @@
+<div class="home-container">
+     <div class="image-con">
+    </div>
+    <div class="content-con">
+        <h2>Welcome to the Login Page {{ loginType }}</h2>
+
+        @if (loginType === 'admin') {
+            <app-admin-login />
+        }
+
+        @if (loginType === 'employee') {
+            <app-employee-login />
+        }
+
+    </div>
+</div>
